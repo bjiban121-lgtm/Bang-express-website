@@ -5,73 +5,202 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bong Express | Delicious Food</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fffaf0;color:#292929}
-header{background:#18251e;color:white;text-align:center;padding:25px 12px}
-header h1{color:#ffbd35;font-size:34px;margin:5px}
-header p{margin:8px}
-nav{background:#263b2d;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
-.hero{text-align:center;padding:65px 15px;background:#fff0d5}
-.hero h2{font-size:30px;color:#a42b16}
-.hero p{font-size:17px}
-.btn{display:inline-block;background:#c52b17;color:white;padding:13px 25px;border-radius:7px;text-decoration:none;margin-top:12px}
-section{padding:35px 15px;text-align:center}
-h2{color:#a42b17}
-.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:700px;margin:auto}
-.item{background:white;padding:22px 10px;border-radius:12px;box-shadow:0 2px 9px #ddd}
-.item h3{margin:8px;color:#9c351d}
-footer{background:#18251e;color:white;text-align:center;padding:25px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf2;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #b22222;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background: #222;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #ffe2bd;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #b22222;
+}
+
+.hero p {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b22222;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #b22222;
+    margin-bottom: 20px;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.item {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.item h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+#about {
+    background: #fff0df;
+}
+
+#contact {
+    background: #fffaf2;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>🍽️ BONG  EXPRESS</h1>
-<p>Delicious Food • Fresh Taste • Best Quality</p>
+    <h1>🍽️ BONG EXPRESS</h1>
+    <p>Delicious Food | Fresh Taste | Best Quality</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#menu">Menu</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>Welcome to Bong Express</h2>
-<p>স্বাদে ও গুণমানে আপনার প্রিয় খাবারের ঠিকানা।</p>
-<p>Enjoy Delicious Food With Your Family!</p>
-<a class="btn" href="#menu">Explore Our Menu</a>
+    <h2>Welcome to Bong Express</h2>
+    <p>Enjoy Delicious Food at Your Doorstep!</p>
+    <p>Freshly Prepared With Love ❤️</p>
+    <a href="#menu" class="btn">Explore Our Menu</a>
 </div>
 
 <section id="menu">
-<h2>Our Food Categories</h2>
-<div class="categories">
-<div class="item"><h3>🍗 Bengali Food</h3><p>Traditional Bengali Taste</p></div>
-<div class="item"><h3>🥘 Indian Food</h3><p>Authentic Indian Cuisine</p></div>
-<div class="item"><h3>🍜 Chinese Food</h3><p>Delicious Chinese Dishes</p></div>
-<div class="item"><h3>🔥 Tandoori</h3><p>Freshly Prepared Specials</p></div>
-<div class="item"><h3>🥗 Healthy Food</h3><p>Nutritious & Fresh</p></div>
-<div class="item"><h3>🍰 Snacks</h3><p>Tasty Snacks & More</p></div>
-</div>
+    <h2>Our Food Categories</h2>
+
+    <div class="items">
+
+        <div class="item">
+            <h3>🍛 Bengali Food</h3>
+            <p>Authentic Bengali Taste</p>
+        </div>
+
+        <div class="item">
+            <h3>🍜 Chinese Food</h3>
+            <p>Delicious Chinese Specials</p>
+        </div>
+
+        <div class="item">
+            <h3>🔥 Tandoori</h3>
+            <p>Freshly Prepared Specials</p>
+        </div>
+
+        <div class="item">
+            <h3>🥗 Healthy Food</h3>
+            <p>Nutritious & Fresh</p>
+        </div>
+
+        <div class="item">
+            <h3>🍰 Snacks</h3>
+            <p>Tasty Snacks & More</p>
+        </div>
+
+    </div>
 </section>
 
-<section id="about"
-<h2>About Bong Express</h2>
-<p>We serve delicious, fresh and quality food for everyone./p>
+<section id="about">
+    <h2>About Bong Express</h2>
+    <p>We serve delicious, fresh and quality food for everyone.</p>
+    <p>Our goal is to bring happiness through great food.</p>
 </section>
 
 <section id="contact">
-<h2>Contact Us</h2>
-<p>📍 Belakoba, prasanna nagar, Jalpaiguri, West Bengal</p
-<p>Home Delivery & Shop Pickup Available</p>
+    <h2>Contact Us</h2>
+    <p>📍 Belakoba, Prasanna Nagar, Jalpaiguri, West Bengal</p>
+    <p>Home Delivery & Shop Pickup Available</p>
 </section>
 
 <footer>
-<p>© 2026 Bong Express. All Rights Reserved.</p>
-<p>Made with ❤️ for Food Lovers</p>
+    <p>© 2026 Bong Express. All Rights Reserved.</p>
+    <p>Made with ❤️ for Food Lovers</p>
 </footer>
 
 </body>
